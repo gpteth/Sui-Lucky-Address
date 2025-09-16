@@ -1,0 +1,19 @@
+[package]
+name = "sui_wallet"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "sui_wallet"
+path = "main.rs"
+
+[dependencies]
+bip39 = "2.0"
+slip10_ed25519 = "0.1"
+ed25519-dalek = "2.0"
+blake2 = "0.10"
+hex = "0.4"
+anyhow = "1.0"
+zeroize = "1.7"
+rand = "0.8"
+bech32 = "0.9"
